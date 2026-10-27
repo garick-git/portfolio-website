@@ -6,6 +6,7 @@ import pokemonImg from "@/public/pokemonImg.png";
 import worklinkImg from "@/public/worklinkImg.png";
 import hooplogicImg from "@/public/hooplogicImg.png";
 import huntsyncImg from "@/public/huntsyncImg.png";
+import phoebeImg from "@/public/phoebe.png";
 
 export const links = [
   {
@@ -35,10 +36,18 @@ export const links = [
 ] as const;
 
 export const projectsData = [
+    {
+    title: "Phoebe",
+       description:
+      "A satellite-viewing app that tells you when to go outside to see the ISS, Tiangong, or Hubble, and whether clouds will get in the way. I built the live 3D globe of about 16,700 satellites, frontend, backend and the AWS deployment, plus Ask Phoebe, an AI assistant that answers questions in plain English.",
+    tags: ["Django", "PostgreSQL", "Next.js", "TypeScript", "AWS", "GitHub Actions"],
+    imageUrl: phoebeImg,
+    href: "https://phoebe.garickm.com/",
+  },
   {
     title: "Hunt-Sync API Audit",
     description:
-      "An AI-assisted testing and security audit of HuntSync, a hunting-club management app with a Django REST Framework and PostgreSQL back end. I designed the testing process, ran every one of its 152 API endpoints through it with Claude and pytest, grew the test suite by 500+ tests, and found defects in 68 endpoints, including payment and safety features, each documented with a failing test and a suggested fix for the founding engineer.",
+      "An AI-assisted security audit of HuntSync, a hunting-club management. I designed the testing process, ran every one of its 152 API endpoints through it with pytest, grew the test suite by 500+ tests, and found defects in 68 endpoints, including payment and safety features, each documented with a failing test and a suggested fix for the founding engineer.",
     tags: ["Python", "Django", "PostgreSQL", "pytest", "Docker", "Claude"],
     imageUrl: huntsyncImg,
     href: "https://huntsafetechnologies.com/",
@@ -46,7 +55,7 @@ export const projectsData = [
   {
     title: "Pokémon Gallery",
     description:
-      "A responsive Pokémon gallery built with Next.js, TypeScript, and Tailwind CSS on top of the PokéAPI. Uses a two-step fetch that loads all requests in parallel, interfaces modeled on the real API response, and explicit loading and error states. WCAG Accessible with ARIA live regions, alert roles, and alt text.",
+      "A simple Pokémon gallery built with Next.js, TypeScript, and Tailwind CSS on top of the PokéAPI. Uses a two-step fetch that loads all requests in parallel, interfaces modeled on the real API response, and explicit loading and error states. WCAG Accessible with ARIA live regions, alert roles, and alt text.",
     tags: ["Next.js", "TypeScript", "React", "Tailwind CSS", "Vercel"],
     imageUrl: pokemonImg,
     href: "https://github.com/garick-git/pokemon-gallery",
@@ -79,33 +88,30 @@ export const projectsData = [
 
 // Ordered by category: languages, front end, back end, testing, infra/tools, other
 export const skillsData = [
-  "Next.js",
   "TypeScript",
-  "Django",
   "Python",
-  "SQL",
-  "JavaScript",
-  "HTML",
-  "CSS",
   "React",
-  "Tailwind CSS",
-  "Framer Motion",
-  "GraphQL",
-  "D3.js",
-  "Flask",
-  "REST APIs",
+  "Next.js",
+  "Django",
   "PostgreSQL",
+  "AWS",
+  "Docker",
+  "GitHub Actions",
+  "REST APIs",
+  "SQL",
+  "Claude API",
+  "Tailwind CSS",
+  "JavaScript",
+  // "Flask",
+  "D3.js",
+  // "GraphQL",
   "WebSockets",
-  "Stripe",
+  // "Stripe",
   "Vitest",
   "pytest",
-  "Docker",
-  "AWS",
+  "Playwright",
   "Git",
-  "Figma",
-  "Jira",
-  "SAP S/4HANA",
-  "English/Spanish",
+  // "SAP S/4HANA",
 ] as const;
 
 // Newest first
@@ -114,9 +120,17 @@ export const experiencesData = [
     title: "Front-End Software Engineer",
     location: "Austin, TX",
     description:
-      "As the sole front-end developer at Jeff Martin Auctioneers, I led the replacement of a legacy ERP with a Dockerized Next.js and TypeScript system, building 176 React components across 83 pages and working with 3 backend engineers on REST API design for 8 services. I interviewed staff and leadership to shape Figma designs, owned 2 WCAG accessibility epics, maintained a 50+ test Vitest suite, and built a WebSocket-powered live auction display with Dolby livestreaming.",
+      "As the sole front-end developer at Jeff Martin Auctioneers, I led the replacement of a legacy ERP with a Dockerized Next.js and TypeScript system, building 176 React components and working with backend engineers on REST API design for 8 services. I interviewed staff to shape Figma designs, owned 2 WCAG accessibility epics, maintained a 50+ test Vitest suite, and built a WebSocket-powered live auction display with Dolby livestreaming.",
     icon: React.createElement(LuCode),
     date: "2024 - 2026",
+  },
+   {
+    title: "Web Development Intern",
+    location: "Austin, TX",
+    description:
+      "At Cooledtured, an e-commerce company, I refactored a legacy front end into a modern React, TypeScript, GraphQL, and Tailwind UI on a Shopify Hydrogen headless storefront, building new components and pages, resolving 9 tickets, and reviewing code across 15 pull requests alongside senior engineers and designers.",
+    icon: React.createElement(LuCode),
+    date: "2023 - 2024",
   },
   {
     title: "Lead Guest Relations Agent",
@@ -126,14 +140,7 @@ export const experiencesData = [
     icon: React.createElement(LuUsers),
     date: "2022 - 2024",
   },
-  {
-    title: "Front-End Intern",
-    location: "Austin, TX",
-    description:
-      "At Cooledtured, an e-commerce company, I refactored a legacy front end into a modern React, TypeScript, GraphQL, and Tailwind UI on a Shopify Hydrogen headless storefront, building new components and pages, resolving 9 tickets, and reviewing code across 15 pull requests alongside senior engineers and designers.",
-    icon: React.createElement(LuCode),
-    date: "2023 - 2024",
-  },
+ 
   {
     title: "Full-Stack Software Intern",
     location: "Austin, TX",
@@ -146,7 +153,7 @@ export const experiencesData = [
     title: "SAP Intern I & II",
     location: "Santiago, Chile",
     description:
-      "At ERP Chile, I configured SAP S/4HANA HR and payroll modules for an international company, designing organizational structures, managing personnel and payroll data, running payroll, and writing ABAP queries to make reporting faster.",
+      "At ERP Chile, I configured SAP S/4HANA HR and payroll modules for an international company, designing organizational structures, managing personnel and payroll data, and writing ABAP queries to make reporting faster.",
     icon: React.createElement(CgWorkAlt),
     date: "2021 - 2022",
   },
