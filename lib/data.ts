@@ -36,10 +36,10 @@ export const links = [
 ] as const;
 
 export const projectsData = [
-    {
+  {
     title: "Phoebe",
-       description:
-      "A satellite-viewing app that tells you when to go outside to see the ISS, Tiangong, or Hubble, and whether clouds will get in the way. I built the live 3D globe of about 16,700 satellites, frontend, backend and the AWS deployment, plus Ask Phoebe, an AI assistant that answers questions in plain English.",
+    description:
+      "A satellite-viewing app that tells you when to go outside to see the ISS, Tiangong, or Hubble, and whether clouds will get in the way. I built all of it, including a live 3D globe of about 16,700 satellites, the Django and PostgreSQL back end, the AWS deployment with CI/CD, and Ask Phoebe, an AI assistant that answers questions in plain English and checks its numbers against real data.",
     tags: ["Django", "PostgreSQL", "Next.js", "TypeScript", "AWS", "GitHub Actions"],
     imageUrl: phoebeImg,
     href: "https://phoebe.garickm.com/",
@@ -47,7 +47,7 @@ export const projectsData = [
   {
     title: "Hunt-Sync API Audit",
     description:
-      "An AI-assisted security audit of HuntSync, a hunting-club management. I designed the testing process, ran every one of its 152 API endpoints through it with pytest, grew the test suite by 500+ tests, and found defects in 68 endpoints, including payment and safety features, each documented with a failing test and a suggested fix for the founding engineer.",
+      "An AI-assisted security audit of HuntSync, a hunting-club management platform. I designed the testing process, ran every one of its 152 API endpoints through it with pytest, grew the test suite by 500+ tests, and found defects in 68 endpoints, including payment and safety features, each documented with a failing test and a suggested fix for the founding engineer.",
     tags: ["Python", "Django", "PostgreSQL", "pytest", "Docker", "Claude"],
     imageUrl: huntsyncImg,
     href: "https://huntsafetechnologies.com/",
@@ -117,6 +117,14 @@ export const skillsData = [
 // Newest first
 export const experiencesData = [
   {
+    title: "Product Engineer",
+    location: "Austin, TX",
+    description:
+      "At The Internet of Team, I'm a product engineer building DigiMEP, an HVAC diagnostics platform that turns field readings into verified repairs and equipment insights. I work across the full stack, from the technicians' mobile field app and the office web portal to the API, database, and integrations behind them, and I help shape the roadmap by turning feedback from technicians and customers into shipped features.",
+    icon: React.createElement(LuCode),
+    date: "2026 - Present",
+  },
+  {
     title: "Front-End Software Engineer",
     location: "Austin, TX",
     description:
@@ -124,7 +132,7 @@ export const experiencesData = [
     icon: React.createElement(LuCode),
     date: "2024 - 2026",
   },
-   {
+  {
     title: "Web Development Intern",
     location: "Austin, TX",
     description:
@@ -140,7 +148,6 @@ export const experiencesData = [
     icon: React.createElement(LuUsers),
     date: "2022 - 2024",
   },
- 
   {
     title: "Full-Stack Software Intern",
     location: "Austin, TX",

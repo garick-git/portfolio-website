@@ -55,15 +55,11 @@ export default function Intro() {
         animate={{ opacity: 1, y: 0}}
         >
             <span className="font-bold">Hello, I'm Garick Mendez.</span>{" "}
-            I'm an Austin-based <span className="font-bold">Full-Stack Software Engineer</span> with{" "}
-            <span className="font-bold">2+ years</span> of professional experience and internships since 2021.
-            I build <span className="italic">fast</span>, <span className="italic">accessible</span> web apps
-            end to end, from the database and API to the interface, for the businesses that run on them.
-            My main stack is{" "}
-            <span className="underline">Next.js (TypeScript)</span>,{" "}
-            <span className="underline">Django (Python)</span>,{" "}
-            <span className="underline">PostgreSQL</span>, and{" "}
-            <span className="underline">AWS</span>.
+            I'm an Austin-based <span className="font-bold">Product Engineer</span> at{" "}
+            <span className="font-bold">The Internet of Team</span>.{" "}
+            I turn <span className="italic">real user problems</span> into shipped features,
+            from the first conversation to the database, API, and interface,
+            and I make sure they <span className="italic">actually make someone's work easier</span>.
         </motion.h1>
         <motion.div className='flex flex-col sm:flex-row items-center justify-center gap-2 px-4 text-lg font-medium'
             initial={{ opacity: 0, y: 100}}
