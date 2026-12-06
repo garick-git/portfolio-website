@@ -42,7 +42,7 @@ export const projectsData = [
       "A satellite-viewing app that tells you when to go outside to see the ISS, Tiangong, or Hubble, and whether clouds will get in the way. I built all of it, including a live 3D globe of about 16,700 satellites, the Django and PostgreSQL back end, the AWS deployment with CI/CD, and Ask Phoebe, an AI assistant that answers questions in plain English and checks its numbers against real data.",
     tags: ["Django", "PostgreSQL", "Next.js", "TypeScript", "AWS", "GitHub Actions"],
     imageUrl: phoebeImg,
-    href: "https://phoebe.garickm.com/",
+    href: "https://github.com/garick-git/phoebe",
   },
   {
     title: "Hunt-Sync API Audit",
